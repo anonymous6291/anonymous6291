@@ -1,0 +1,174 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref} % 
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+\begin{center}
+    \textbf{\Huge \scshape Anish Kumar Shaw} \\ 
+    \vspace{5pt}
+    % \small \textbf{Anish Kumar Shaw} $-$
+    \small \faPhone\ 8961xxxxxx $|$ 
+    \href{mailto:anishkumarshaw02@gmail.com}{\faEnvelope\ \underline{anishkumarshaw02@gmail.com}} $|$
+    \href{https://linkedin.com/in/anonymous6291}{\faLinkedin\ \underline{LinkedIn}} $|$ 
+    \href{https://github.com/anonymous6291}{\faGithub\ \underline{GitHub}} $|$
+    \href{https://leetcode.com/u/anonymous6291/}{\faleetcode\ \underline{LeetCode}}
+\end{center}
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Guru Gobind Singh Educational Society's Technical Campus}{Expected Graduation: June 2027}
+      {Bachelor of Technology in Computer Science \& Engineering}{}
+    \resumeSubheading
+      {St. Augustine's Day School}{March 2021 -- April 2023}
+      {Secondary High}
+      {Percentage: 82\%}
+  \resumeSubHeadingListEnd
+%-----------Projects-----------
+\section{Projects}
+    \begin{itemize}[leftmargin=0.15in, label={}]
+ \item
+\textbf{Talk To Document - RAG Project (Spring Boot, Hibernate, Maven, llama.cpp, REST API):} \newline
+A full-stack Retrieval-Augmented Generation (RAG) application that enables users to upload, organize, and query documents using semantic search and LLM-powered question answering.
+\resumeItemListStart 
+\item Implemented document ingestion using Apache Tika with custom text chunking, vector embedding generation using Gemma-300M-BF16 and custom Qdrant and llama.cpp REST API handling.
+\item Integrated semantic retrieval using Qdrant and LLM-based query refinement and answer generation with Qwen2.5-Coder-3B-Instruct.
+\item Achieved accuracy over 90\%.
+\resumeItemListEnd
+ \href{https://github.com/anonymous6291/talk_to_document}{\faGithub\ \underline{https://github.com/anonymous6291/talk\_to\_document}}
+\item
+\textbf{AI Agent - Local LLM Automation (Java, Maven, llama.cpp, REST API):}\newline
+AI-powered agent that converts natural-language instructions into executable system actions using Java, llama.cpp, and Qwen2.5-Coder-3B-Instruct.
+\resumeItemListStart 
+\item Integrated Telegram Bot API to execute commands and transfer files remotely.
+\item Password-based authentication and user blocking, significantly reducing unauthorized access.
+\item Implemented user permission based command execution, reducing arbitrary and destructive command execution by 100\%.
+\resumeItemListEnd
+ \href{https://github.com/anonymous6291/AI-Agent}{\faGithub\ \underline{https://github.com/anonymous6291/AI-Agent}}
+\item
+\textbf{SecureVault - Encrypted Password \& File Manager (Java, Swing, Cryptography, Maven):} \newline
+A cross-platform encrypted vault for securely storing files, passwords, API keys, and directories using modern cryptographic techniques with configurable lockdown and self-destruct mechanisms.
+\resumeItemListStart 
+\item AES-256-GCM encryption and PBKDF2-HMAC-SHA256 key derivation for file, password, and API Key storage.
+\item Achieved up to 4× faster bulk file processing using Java Virtual Threads and Executors while supporting 500+ concurrent file operations.
+\item Designed a vault-key architecture, that allows password rotation in $< 1\text{s}$ , independent of vault size.
+\resumeItemListEnd
+ \href{https://github.com/anonymous6291/secure-vault-gui}{\faGithub\ \underline{https://github.com/anonymous6291/secure-vault-gui}}
+    \end{itemize}
+%-----------SKILLS-----------
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{
+\item{\textbf{Languages:} Java (Core \& Advanced), Python, C, SQL}
+\item{\textbf{Frameworks / Libraries:} Spring Boot, Hibernate, Tika, Swing, llama.cpp}
+\item{\textbf{Databases:} Postgres, Qdrant}
+\item{\textbf{Tools:} Maven, Git, GitHub, IntelliJ IDEA}
+\item{\textbf{Concepts:} RAG, AI Agents, LLM Deployment, REST API, Concurrency, Cryptography, DSA}
+\item{\textbf{Operating Systems:} Linux, Windows}
+}
+ \end{itemize}
+%-----------Achievements-----------
+\section{Achievements}
+    \begin{itemize}[noitemsep]
+\item Winner — BIT Sindri CodeQuest 2026
+\item GATE 2026 Qualified
+\item Solved 1100+ LeetCode problems (Java, C, C++, Python)
+    \end{itemize}
+%-------------------------------------------
+\end{document}
