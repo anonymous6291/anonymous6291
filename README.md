@@ -10,7 +10,9 @@
 
 - 👨‍💻 All of my projects are available at **[My Github profile](https://github.com/anonymous6291)**
 
-- 📄 Know about my experiences **[View Resume](https://raw.githubusercontent.com/anonymous6291/anonymous6291/main/Anish-Resume.pdf)**
+- 📄 Know about my experiences **[View Resume](https://raw.githubusercontent.com/anonymous6291/anonymous6291/main/Anish_Resume_No_Number_v1_0_0.pdf)**
+
+- 📑 My **[Resume template](https://raw.githubusercontent.com/anonymous6291/anonymous6291/main/Anish_Resume_Template.tex)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
