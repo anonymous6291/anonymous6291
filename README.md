@@ -17,7 +17,7 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://github.com/anonymous6291" target="blank"><img align="center" src="https://raw.githubusercontent.com/anonymous6291/anonymous6291/refs/heads/main/assests/icons/social/github.svg" alt="anonymous6291" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/anonymous6291" target="blank"><img align="center" src="https://raw.githubusercontent.com/anonymous6291/anonymous6291/refs/heads/main/assests/icons/social/twitter.svg" alt="anonymous6291" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/anonymous6291" target="blank"><img align="center" src="https://raw.githubusercontent.com/anonymous6291/anonymous6291/refs/heads/main/assests/icons/social/linked-in-alt.svg" alt="anonymous6291" height="30" width="40" /></a>
 <a href="https://twitter.com/anonymous6291" target="blank"><img align="center" src="https://raw.githubusercontent.com/anonymous6291/anonymous6291/refs/heads/main/assests/icons/social/twitter.svg" alt="anonymous6291" height="30" width="40" /></a>
 <a href="https://hackerrank.com/anonymous6291" target="blank"><img align="center" src="https://raw.githubusercontent.com/anonymous6291/anonymous6291/refs/heads/main/assests/icons/social/hackerrank.svg" alt="anonymous6291" height="30" width="40" /></a>
 <a href="https://leetcode.com/anonymous6291" target="blank"><img align="center" src="https://raw.githubusercontent.com/anonymous6291/anonymous6291/refs/heads/main/assests/icons/social/leet-code.svg" alt="anonymous6291" height="30" width="40" /></a>
