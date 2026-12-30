@@ -14,6 +14,8 @@
 
 - 📑 My **[Resume template](https://raw.githubusercontent.com/anonymous6291/anonymous6291/main/Anish_Resume_Template.tex)**
 
+- 📒 Short **[DSA Tips](https://raw.githubusercontent.com/anonymous6291/anonymous6291/main/assests/dsa.ctd)** (open via CherryTree)
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://github.com/anonymous6291" target="blank"><img align="center" src="https://raw.githubusercontent.com/anonymous6291/anonymous6291/refs/heads/main/assests/icons/social/github.svg" alt="anonymous6291" height="30" width="40" /></a>
