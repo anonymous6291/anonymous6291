@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cherrytree>
+  <bookmarks list=""/>
+  <node unique_id="1" master_id="0" name="DSA" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798204843" ts_lastsave="1798206654">
+    <node unique_id="2" master_id="0" name="linear" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798204927" ts_lastsave="1798437594">
+      <node unique_id="4" master_id="0" name="prefix/suffix" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798205036" ts_lastsave="1798392214">
+        <rich_text>Breaking problem into prefix, suffix or both.</rich_text>
+      </node>
+      <node unique_id="5" master_id="0" name="monotonic stack" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798205081" ts_lastsave="1798437730">
+        <rich_text>when nearest max/min element is needed.</rich_text>
+      </node>
+      <node unique_id="6" master_id="0" name="sieve of eratosthenes" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798205212" ts_lastsave="1798208062">
+        <rich_text>finding all prime numbers between 1 to n.
+
+boolean[] isPrime = new boolean[n];
+Arrays.fill(isPrime, true);
+isPrime[1] = false;
+
+</rich_text>
+        <rich_text scale="h3">is_prime[1] = false;
+
+for (int p = 2; p * p &lt;= n; p++) {          
+	if (is_prime[p]) {
+		for (int i = p * p; i &lt;= n; i += p) {
+			s_prime[i] = false; 
+		}         
+	}     
+}</rich_text>
+      </node>
+      <node unique_id="7" master_id="0" name="subarray/substring" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798205408" ts_lastsave="1798207196">
+        <rich_text>start from left to right. For each current index seek left.
+
+This will result in considering every subarray/substring.
+
+Intuition:
+
+1) For index i, the current element  is added to every subarray/substring of previous (i -1)th index + this single element as alone.</rich_text>
+      </node>
+      <node unique_id="16" master_id="0" name="binary search" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798206884" ts_lastsave="1798206886">
+        <rich_text>normal bs
+
+bs on answers</rich_text>
+      </node>
+      <node unique_id="17" master_id="0" name="sliding window" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798206958" ts_lastsave="1798206958"/>
+      <node unique_id="18" master_id="0" name="two pointer" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798207004" ts_lastsave="1798207004"/>
+      <node unique_id="19" master_id="0" name="linked list" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798207056" ts_lastsave="1798207259">
+        <rich_text>use when elements needed must be at the corners.
+
+For ex: LRU, LFU</rich_text>
+      </node>
+      <node unique_id="20" master_id="0" name="rolling hash" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798207317" ts_lastsave="1798207317"/>
+      <node unique_id="21" master_id="0" name="divide and conquer" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798207431" ts_lastsave="1798207436">
+        <rich_text>splitting problems then merging the results.</rich_text>
+      </node>
+      <node unique_id="24" master_id="0" name="line sweep" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798437594" ts_lastsave="1798437594"/>
+    </node>
+    <node unique_id="3" master_id="0" name="non-linear" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798204945" ts_lastsave="1798206393">
+      <node unique_id="8" master_id="0" name="topological order" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798205590" ts_lastsave="1798205877">
+        <rich_text>Traversing on the basis of dependency.
+
+BFS: Start with node with inorder = 0
+
+DFS: Perform operation on all the children then added this to the stack.</rich_text>
+      </node>
+      <node unique_id="9" master_id="0" name="BFS/DFS" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798205907" ts_lastsave="1798205911"/>
+      <node unique_id="10" master_id="0" name="Dijkstra" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798205932" ts_lastsave="1798205936">
+        <rich_text>One node to all node shortest path algorithm.
+
+-ve weight cycle not accepted.</rich_text>
+      </node>
+      <node unique_id="11" master_id="0" name="Bellman Ford" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798205984" ts_lastsave="1798206142">
+        <rich_text>One node to all node shortest path with -ve weight cycle detection.
+
+    public long[] bellmanFord(int vertices, int[][] edges, int source) {
+        long INF = Long.MAX_VALUE / 4L;
+        long[] dist = new long[vertices];
+
+        // Mark every distance as unreachable.
+        Arrays.fill(dist, INF);
+
+        // Set the source distance before edge relaxation.
+        dist[source] = 0L;
+
+        // Relax every edge up to vertices - 1 times.
+        for (int pass = 1; pass &lt;= vertices - 1; pass++) {
+            boolean updated = false;
+
+            // Scan the complete directed edge list.
+            for (int[] edge : edges) {
+                int from = edge[0];
+                int to = edge[1];
+                long weight = edge[2];
+
+                // Ignore edges leaving unreachable vertices.
+                if (dist[from] == INF) {
+                    continue;
+                }
+
+                // Record a shorter path through the departure vertex.
+                if (dist[from] + weight &lt; dist[to]) {
+                    dist[to] = dist[from] + weight;
+                    updated = true;
+                }
+            }
+
+            // Stop after a pass with no distance change.
+            if (!updated) {
+                break;
+            }
+        }
+
+        // Detect a negative cycle reachable from the source.
+        for (int[] edge : edges) {
+            int from = edge[0];
+            int to = edge[1];
+            long weight = edge[2];
+
+            // A further relaxation means a reachable negative cycle exists.
+            if (dist[from] != INF &amp;&amp; dist[from] + weight &lt; dist[to]) {
+                return new long[]{-1L};
+            }
+        }
+
+        // Return all shortest distances.
+        return dist;
+    }
+</rich_text>
+      </node>
+      <node unique_id="12" master_id="0" name="Floyd Warshall" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798206393" ts_lastsave="1798206559">
+        <rich_text>Every node to every node shortest path algorithm.
+
+    // Replace direct-edge values with all-pairs shortest distances.
+    public void shortestDistance(int[][] matrix) {
+        int vertices = matrix.length;
+        int infinity = 1000000000;
+
+        // Convert missing-edge markers into a safe infinity value.
+        for (int row = 0; row &lt; vertices; row++) {
+            for (int col = 0; col &lt; vertices; col++) {
+                if (matrix[row][col] == -1) {
+                    matrix[row][col] = infinity;
+                }
+            }
+            matrix[row][row] = 0;
+        }
+
+        // Add each vertex to the allowed intermediate set.
+        for (int middle = 0; middle &lt; vertices; middle++) {
+            // Check every ordered source and destination pair.
+            for (int source = 0; source &lt; vertices; source++) {
+                for (int destination = 0;
+                     destination &lt; vertices;
+                     destination++) {
+                    // Skip a route containing an unreachable segment.
+                    if (matrix[source][middle] == infinity ||
+                        matrix[middle][destination] == infinity) {
+                        continue;
+                    }
+
+                    // Compare the current route with the middle route.
+                    matrix[source][destination] = Math.min(
+                        matrix[source][destination],
+                        matrix[source][middle]
+                            + matrix[middle][destination]
+                    );
+                }
+            }
+        }
+
+        // Restore the required missing-path marker.
+        for (int row = 0; row &lt; vertices; row++) {
+            for (int col = 0; col &lt; vertices; col++) {
+                if (matrix[row][col] == infinity) {
+                    matrix[row][col] = -1;
+                }
+            }
+        }
+    }</rich_text>
+      </node>
+    </node>
+    <node unique_id="13" master_id="0" name="common" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798206654" ts_lastsave="1798652595">
+      <node unique_id="14" master_id="0" name="dsu" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798206667" ts_lastsave="1798652577">
+        <rich_text>Finding if two elements belong to the same set and union of two sets.
+
+</rich_text>
+      </node>
+      <node unique_id="15" master_id="0" name="bit-manipulation" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798206757" ts_lastsave="1798206796">
+        <rich_text>Count unique letters
+Subset problem</rich_text>
+      </node>
+      <node unique_id="22" master_id="0" name="gcd" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798391818" ts_lastsave="1798455645">
+        <rich_text>gcd(ma, mb) = m*gcd(a,b)
+
+gcd(a,b) = gcd(-a,b) = gcd(a, -b) = gcd(-a,-b)
+
+</rich_text>
+        <rich_text weight="heavy">whenever the GCD changes as you add elements to a sequence or subarray, its new value drops by at least half</rich_text>
+        <rich_text>.
+
+• </rich_text>
+        <rich_text scale="h3" weight="heavy">At most \(\log_2(V)\) distinct values:</rich_text>
+        <rich_text scale="h3"> If you start with a number V (for example, V ≤ 10⁹ or 2³⁰) and keep taking the GCD with new elements, the value can drop at most \(\lfloor \log_2(V) \rfloor\) times before hitting 1 (around </rich_text>
+        <rich_text scale="h3" weight="heavy">30 times</rich_text>
+        <rich_text scale="h3"> for 32-bit integers, or </rich_text>
+        <rich_text scale="h3" weight="heavy">60 times</rich_text>
+        <rich_text scale="h3"> for 64-bit integers).</rich_text>
+        <rich_text>
+
+• </rich_text>
+        <rich_text scale="h3" weight="heavy">Subarray compression:</rich_text>
+        <rich_text scale="h3"> For any fixed right (or left) endpoint of an array, all subarrays ending at that index can be grouped into at most ≈ 30 (or 60) contiguous blocks that share the exact same GCD.</rich_text>
+      </node>
+      <node unique_id="23" master_id="0" name="mod" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798392028" ts_lastsave="1798392038">
+        <rich_text>(a*b) mod n = ((a mod n) * (b mod n)) mod n</rich_text>
+      </node>
+      <node unique_id="25" master_id="0" name="lexicograpgical order" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798652560" ts_lastsave="1798652561">
+        <rich_text>sorting
+
+dsu</rich_text>
+      </node>
+      <node unique_id="26" master_id="0" name="swaps" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798652595" ts_lastsave="1798652596">
+        <rich_text>dsu</rich_text>
+      </node>
+    </node>
+  </node>
+</cherrytree>
