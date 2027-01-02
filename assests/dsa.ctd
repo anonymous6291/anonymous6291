@@ -54,7 +54,7 @@ For ex: LRU, LFU</rich_text>
       </node>
       <node unique_id="24" master_id="0" name="line sweep" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798437594" ts_lastsave="1798437594"/>
     </node>
-    <node unique_id="3" master_id="0" name="non-linear" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798204945" ts_lastsave="1798206393">
+    <node unique_id="3" master_id="0" name="non-linear" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798204945" ts_lastsave="1798871594">
       <node unique_id="8" master_id="0" name="topological order" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798205590" ts_lastsave="1798205877">
         <rich_text>Traversing on the basis of dependency.
 
@@ -176,6 +176,58 @@ DFS: Perform operation on all the children then added this to the stack.</rich_t
             }
         }
     }</rich_text>
+      </node>
+      <node unique_id="27" master_id="0" name="graph" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798871594" ts_lastsave="1798871596">
+        <rich_text>The 3 Core Rules for Shortest Path on Graphs
+1. </rich_text>
+        <rich_text scale="h3" weight="heavy">Directed Acyclic Graph (DAG) → Top-Down DFS + Memoization works.</rich_text>
+        <rich_text>• </rich_text>
+        <rich_text scale="h3">Because there are no cycles, a child state never queries an unfinished ancestor. Every recursive call finishes completely before its parent caches </rich_text>
+        <rich_text family="monospace" scale="h3">dp[u]</rich_text>
+        <rich_text scale="h3">.</rich_text>
+        <rich_text>
+
+
+• </rich_text>
+        <rich_text scale="h3" weight="heavy">Cyclic Graph + Equal Edge Weights (like Snakes &amp; Ladders) → Use BFS.</rich_text>
+        <rich_text>◇ </rich_text>
+        <rich_text scale="h3">Every dice roll has weight </rich_text>
+        <rich_text family="monospace" scale="h3">1</rich_text>
+        <rich_text scale="h3">. BFS processes nodes in exact distance order (</rich_text>
+        <rich_text family="monospace" scale="h3">0, 1, 2, ...</rich_text>
+        <rich_text scale="h3">), so the first time you reach any square, you already have its guaranteed shortest distance without needing future subproblems to finish first.</rich_text>
+        <rich_text>
+
+
+• </rich_text>
+        <rich_text scale="h3" weight="heavy">Cyclic Graph + Different Edge Weights → Use Dijkstra's Algorithm.</rich_text>
+        <rich_text>◇ </rich_text>
+        <rich_text scale="h3">Always expand the unvisited node with the smallest known distance so far using a priority queue.</rich_text>
+        <rich_text>
+
+
+
+Quick Mental Checklist Before Writing DP on a Graph
+◇ </rich_text>
+        <rich_text style="italic" scale="h3">"Can a path ever loop back to a state I'm currently visiting?"</rich_text>
+        <rich_text>▪ </rich_text>
+        <rich_text scale="h3" weight="heavy">No:</rich_text>
+        <rich_text scale="h3"> Memoized DFS (</rich_text>
+        <rich_text family="monospace" scale="h3">dp[]</rich_text>
+        <rich_text scale="h3">) is safe.</rich_text>
+        <rich_text>
+▪ </rich_text>
+        <rich_text scale="h3" weight="heavy">Yes:</rich_text>
+        <rich_text scale="h3"> Switch to </rich_text>
+        <rich_text scale="h3" weight="heavy">BFS</rich_text>
+        <rich_text scale="h3"> (unweighted) or </rich_text>
+        <rich_text scale="h3" weight="heavy">Dijkstra</rich_text>
+        <rich_text scale="h3"> (weighted).</rich_text>
+        <rich_text>
+
+
+
+</rich_text>
       </node>
     </node>
     <node unique_id="13" master_id="0" name="common" prog_lang="custom-colors" tags="" readonly="0" nosearch_me="0" nosearch_ch="0" custom_icon_id="0" is_bold="0" foreground="" ts_creation="1798206654" ts_lastsave="1798652595">
